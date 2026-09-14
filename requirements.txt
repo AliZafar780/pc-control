@@ -16,7 +16,7 @@ torch>=2.12.1
 
 # Social media APIs
 tweepy>=4.17.0
-praw>=7.7.0
+praw>=8.0.3
 httpx>=0.28.1
 
 # Utilities
